@@ -2531,3 +2531,12 @@ footer {
         transform: none !important;
     }
 }
+
+/* Let the homepage fallback message fill the event card */
+#next-event-container > .no-events-message {
+    grid-column: 1 / -1;
+    min-width: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+}
