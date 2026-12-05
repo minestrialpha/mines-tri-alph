@@ -2540,3 +2540,183 @@ footer {
     border: 0;
     background: transparent;
 }
+
+/* ===========================
+   About page: "Who We Are" text
+   =========================== */
+
+.about-main-content p.about-lead {
+    margin-bottom: 22px;
+    padding-left: 18px;
+    border-left: 4px solid var(--medium-blue);
+
+    color: var(--dark-navy);
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.55;
+}
+
+.about-pillars {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    margin: 4px 0 24px;
+    padding: 0;
+
+    list-style: none;
+}
+
+.about-pillars li {
+    padding: 8px 16px;
+
+    color: var(--mines-blue);
+    border: 1px solid #c9dfec;
+    border-radius: 999px;
+    background-color: var(--pale-blue);
+
+    font-size: 0.92rem;
+    font-weight: 700;
+}
+
+.about-national-note {
+    margin-top: 26px;
+    padding: 20px 22px;
+
+    border-radius: 10px;
+    background-color: var(--cool-gray);
+}
+
+.about-main-content .about-national-note p {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.65;
+}
+
+.about-main-content .about-national-note p.about-national-label {
+    margin-bottom: 6px;
+
+    color: var(--medium-blue);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+
+/* ===========================
+   About page: Leadership team
+   =========================== */
+
+.leadership-section {
+    background-color: var(--cool-gray);
+}
+
+.leadership-content {
+    padding-top: 110px;
+    padding-bottom: 110px;
+}
+
+.leadership-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-bottom: 30px;
+}
+
+.leader-card {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+
+    overflow: hidden;
+
+    border: 1px solid #d7e2e9;
+    border-radius: 12px;
+    background-color: var(--white);
+    box-shadow: 0 10px 30px rgba(7, 26, 47, 0.07);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.leader-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 35px rgba(7, 26, 47, 0.12);
+}
+
+.leader-card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 240px;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.leader-card-content {
+    padding: 28px 30px;
+    border-left: 5px solid var(--medium-blue);
+}
+
+.leader-role {
+    margin: 0 0 8px;
+
+    color: var(--medium-blue);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.leader-card h3 {
+    margin: 0;
+    color: var(--dark-navy);
+    font-size: 1.4rem;
+}
+
+.leader-major {
+    margin: 6px 0 0;
+    color: #5f6872;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.leader-bio {
+    margin: 14px 0 0;
+    color: #56616d;
+    font-size: 0.97rem;
+    line-height: 1.65;
+}
+
+
+/* Leadership on tablets and phones */
+
+@media (max-width: 950px) {
+
+    .leader-card {
+        grid-template-columns: 200px 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .leadership-content {
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+    .leader-card {
+        grid-template-columns: 1fr;
+    }
+
+    .leader-card img {
+        height: 320px;
+    }
+
+    .leader-card-content {
+        padding: 24px;
+        border-left: 0;
+        border-top: 5px solid var(--medium-blue);
+    }
+}
